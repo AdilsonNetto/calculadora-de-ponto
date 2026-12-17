@@ -126,7 +126,7 @@ footer b{display:block;color:var(--pri);font-size:14px;margin-bottom:2px}
 </style>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Calculadora de ponto: registra a saída para o almoço e mostra o horário de retorno (+1h24), com alerta. Funciona offline depois de instalada.">
-<link rel="manifest" href="manifest.webmanifest?v=7">
+<link rel="manifest" href="manifest.webmanifest?v=8">
 <link rel="icon" type="image/svg+xml" href="icons/logo4.svg">
 <link rel="apple-touch-icon" href="icons/logo4.svg">
 <meta name="mobile-web-app-capable" content="yes">
@@ -194,25 +194,28 @@ footer b{display:block;color:var(--pri);font-size:14px;margin-bottom:2px}
 <div class="sheet" id="pvs" aria-hidden="true">
   <div class="box" role="dialog" aria-label="Política de Privacidade">
     <h2>Política de Privacidade</h2>
-    <div class="upd">Calculadora de Ponto • Almoço 1h24 • Atualizada em 08/12/2026</div>
+    <div class="upd">Calculadora de Ponto • Almoço 1h24 • Atualizada em 16/12/2026</div>
     <h3>1. Resumo</h3>
-    <p>Este aplicativo funciona somente no seu aparelho. Ele não coleta, não envia e não compartilha nenhum dado seu com ninguém.</p>
-    <h3>2. O que fica guardado</h3>
+    <p>Este é um aplicativo instalável que funciona somente no seu aparelho. Ele não coleta, não envia e não compartilha nenhum dado seu com ninguém: não tem conta, login, servidor de dados, anúncios nem rastreio.</p>
+    <h3>2. Instalação e funcionamento offline</h3>
+    <p>O aplicativo é baixado uma única vez pelo link oficial (hospedado no GitHub Pages) ao abrir a página e tocar em “Instalar aplicativo no celular”. Depois de instalado, ele funciona offline, sem internet, como um aplicativo comum, com ícone na tela inicial.</p>
+    <p>Ao baixar o aplicativo, o serviço de hospedagem (GitHub) pode registrar dados técnicos padrão de acesso à página, como endereço IP e data/hora, conforme a política do próprio GitHub. Nenhum horário de ponto seu é enviado para lá.</p>
+    <h3>3. O que fica guardado</h3>
     <ul><li>Os horários de saída e retorno que você registra.</li><li>Sua preferência de som (ligado ou desligado).</li></ul>
-    <p>Tudo fica no armazenamento local do navegador (localStorage) deste aparelho.</p>
-    <h3>3. Sem internet, sem rastreio</h3>
-    <p>O app não usa servidores, cookies, anúncios, análises ou bibliotecas externas, e uma regra de segurança (CSP) bloqueia qualquer conexão de rede feita pela página.</p>
+    <p>Tudo fica guardado apenas no armazenamento local deste aparelho. O uso é individual: cada pessoa, no seu celular, vê somente os próprios registros. Ninguém consegue ver ou alterar o ponto de outra pessoa.</p>
     <h3>4. Permissões</h3>
-    <p>Som e vibração não pedem permissão. O app não acessa localização, câmera, microfone, contatos, fotos ou arquivos.</p>
+    <p>O aplicativo não pede nenhuma permissão: não acessa localização, câmera, microfone, contatos, fotos, arquivos nem notificações. Som e vibração funcionam sem permissão, e ele tenta manter a tela ligada durante o almoço para o alerta tocar.</p>
     <h3>5. Avisos sonoros</h3>
-    <p>O app apita somente enquanto está aberto na tela. Para isso, ele tenta manter a tela ligada durante o almoço.</p>
+    <p>O aplicativo apita faltando 5 minutos para o retorno e na hora de bater o ponto, somente enquanto estiver aberto na tela. Se ele for fechado ou ficar em segundo plano, o alarme pode não tocar — por isso, deixe o aplicativo aberto durante o almoço e o volume de mídia do celular alto.</p>
     <h3>6. Seus direitos (LGPD – Lei 13.709/2018)</h3>
-    <p>Você pode ver seus registros a qualquer momento no histórico, excluir um registro pela lixeira, apagar tudo em “Limpar histórico” ou limpar os dados do site nas configurações do navegador.</p>
+    <p>Você pode ver seus registros a qualquer momento no histórico, excluir um registro pela lixeira, apagar tudo em “Limpar histórico”, limpar os dados do site nas configurações do navegador ou desinstalar o aplicativo, o que apaga os dados guardados nele.</p>
     <h3>7. Quem usa o mesmo aparelho</h3>
     <p>Quem tiver acesso ao seu celular e ao mesmo navegador pode ver o histórico. Use o bloqueio de tela.</p>
-    <h3>8. Aviso importante</h3>
+    <h3>8. Segurança do link</h3>
+    <p>Instale somente pelo link oficial divulgado pelo desenvolvedor. Não acesse links parecidos enviados por terceiros.</p>
+    <h3>9. Aviso importante</h3>
     <p>Este é um apoio pessoal para lembrar o horário de retorno do almoço. Ele não substitui o registro oficial de ponto do Grupo Barralcool e não tem valor de comprovante.</p>
-    <h3>9. Contato</h3>
+    <h3>10. Contato</h3>
     <p>Desenvolvido por Adilson P. Netto, setor Controle Agrícola.</p>
     <button class="btn" id="pvClose" type="button" style="margin-top:18px">Fechar</button>
   </div>
