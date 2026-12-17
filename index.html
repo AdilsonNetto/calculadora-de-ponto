@@ -126,7 +126,7 @@ footer b{display:block;color:var(--pri);font-size:14px;margin-bottom:2px}
 </style>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Calculadora de ponto: registra a saída para o almoço e mostra o horário de retorno (+1h24), com alerta. Funciona offline depois de instalada.">
-<link rel="manifest" href="manifest.webmanifest?v=4">
+<link rel="manifest" href="manifest.webmanifest?v=5">
 <link rel="icon" type="image/svg+xml" href="icons/logo2.svg">
 <link rel="apple-touch-icon" href="icons/logo2.svg">
 <meta name="mobile-web-app-capable" content="yes">
@@ -250,8 +250,8 @@ function tone(f,t0,d,v,type){
 var S={
   tick:function(){tone(1900,0,.025,.035,'square')},
   ok:function(){tone(660,0,.14);tone(880,.12,.14);tone(1320,.24,.34)},
-  warn:function(){tone(880,0,.16,.22,'triangle');tone(880,.26,.16,.22,'triangle')},
-  done:function(){[0,.55,1.1].forEach(function(t){tone(784,t,.2,.28,'triangle');tone(1047,t+.2,.3,.28,'triangle')})},
+  warn:function(){[0,.9,1.8].forEach(function(t){tone(988,t,.22,.95,'square');tone(1319,t+.3,.22,.95,'square');tone(988,t+.6,.22,.95,'square')})},
+  done:function(){[0,.7,1.4,2.1].forEach(function(t){tone(988,t,.28,1,'square');tone(1319,t+.32,.38,1,'square')})},
   del:function(){tone(320,0,.14,.12,'sawtooth')}
 };
 var ICON_ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -345,7 +345,7 @@ function tick(){
       if(w)H.classList.add('warn');
       $('count').textContent='Faltam '+fmtCount(left);
       $('mStatus').innerHTML='<span class="dot"></span>'+(w?'Quase lá':'Em almoço');
-      if(w&&!fl[r.id+'w']){fl[r.id+'w']=1;if(!first){S.warn();vib([120,80,120])}}
+      if(w&&!fl[r.id+'w']){fl[r.id+'w']=1;if(!first){S.warn();vib([400,150,400,150,600])}}
     }
   }
   if(txt!==lastRet){
@@ -397,7 +397,7 @@ var ringT=null;
 function stopRing(){clearInterval(ringT);ringT=null}
 function ring(){
   stopRing();var n=0;
-  var go=function(){S.done();vib([300,150,300,150,600]);if(++n>=12)stopRing()};
+  var go=function(){S.done();vib([600,200,600,200,1000]);if(++n>=12)stopRing()};
   go();if(n<12)ringT=setInterval(go,5000);
 }
 document.addEventListener('pointerdown',stopRing);
